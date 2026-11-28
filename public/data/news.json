@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T00:04:20.958Z",
+ "generatedAt": "2026-11-28T14:14:38.403Z",
  "sources": [
   {
    "name": "Federal Reserve",
@@ -45,6 +45,18 @@
   }
  ],
  "items": [
+  {
+   "id": "z572kn",
+   "title": "Boris Vujčić: Interview with Kurier",
+   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
+   "source": "European Central Bank",
+   "sourceHome": "https://www.ecb.europa.eu",
+   "published": "2026-11-28T08:00:00.000Z",
+   "excerpt": "",
+   "category": "central-banks",
+   "concepts": [],
+   "lang": "en"
+  },
   {
    "id": "1g7m633",
    "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
@@ -559,30 +571,6 @@
    "published": "2026-11-22T13:00:01.000Z",
    "excerpt": "Domino's, Papa Johns and Pizza Hut face weaker demand, more delivery competition and changing eating habits, including GLP-1 use.",
    "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "1pjtra0",
-   "title": "International first class is over for U.S. airlines. Enter the mega business-class cabin",
-   "link": "https://www.cnbc.com/2026/11/21/us-airlines-first-class-business-class.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-11-21T12:00:01.000Z",
-   "excerpt": "Airlines are opting to build giant business-class cabins with ever-more luxurious suites.",
-   "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "fddtba",
-   "title": "How China is using summits to expand its global influence",
-   "link": "https://www.cnbc.com/2026/11/21/china-xi-trump-putin-global-diplomacy-shenzhen.html",
-   "source": "CNBC Finance",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-11-21T06:00:02.000Z",
-   "excerpt": "Chinese President Xi Jinping has helped coordinate yet another photo-op of global significance.",
-   "category": "equity-markets",
    "concepts": [],
    "lang": "en"
   }
