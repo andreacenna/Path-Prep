@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T22:30:05.943Z",
+ "generatedAt": "2026-11-29T14:16:44.273Z",
  "sources": [
   {
    "name": "Federal Reserve",
@@ -45,6 +45,18 @@
   }
  ],
  "items": [
+  {
+   "id": "hzbzk4",
+   "title": "Netflix's gaming strategy is maturing. Will it pay off?",
+   "link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+   "source": "CNBC Business",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-11-29T13:00:01.000Z",
+   "excerpt": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
+   "category": "ma",
+   "concepts": [],
+   "lang": "en"
+  },
   {
    "id": "z572kn",
    "title": "Boris Vujčić: Interview with Kurier",
@@ -559,18 +571,6 @@
    "published": "2026-11-23T10:00:00.000Z",
    "excerpt": "The Prudential Regulation Authority (PRA) has today published the results of its 2026 Dynamic General Insurance Stress Test (DyGIST)",
    "category": "central-banks",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "92ft3b",
-   "title": "Pizza chains are under pressure. GLP-1 use is only one part of the problem",
-   "link": "https://www.cnbc.com/2026/11/22/pizza-chains-sales-glp-1-demand.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-11-22T13:00:01.000Z",
-   "excerpt": "Domino's, Papa Johns and Pizza Hut face weaker demand, more delivery competition and changing eating habits, including GLP-1 use.",
-   "category": "ma",
    "concepts": [],
    "lang": "en"
   }
