@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T16:57:08.278Z",
+ "generatedAt": "2026-12-01T23:54:46.590Z",
  "sources": [
   {
    "name": "Federal Reserve",
@@ -45,6 +45,153 @@
   }
  ],
  "items": [
+  {
+   "id": "1aq8jyh",
+   "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+   "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+   "source": "CNBC Finance",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-01T23:33:59.000Z",
+   "excerpt": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
+   "category": "equity-markets",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "1llfu6m",
+   "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+   "source": "U.S. SEC",
+   "sourceHome": "https://www.sec.gov",
+   "published": "2026-12-01T21:00:52.000Z",
+   "excerpt": "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC, and Morgan Stanley Europe SE (collectively,…",
+   "category": "regulation",
+   "concepts": [
+    "disclosure"
+   ],
+   "lang": "en"
+  },
+  {
+   "id": "1al1o9c",
+   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "source": "Federal Reserve",
+   "sourceHome": "https://www.federalreserve.gov",
+   "published": "2026-12-01T21:00:00.000Z",
+   "excerpt": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infrastructure",
+   "category": "central-banks",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "14eil6m",
+   "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+   "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+   "source": "CNBC Business",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-01T18:16:10.000Z",
+   "excerpt": "Even with concerns about the economy, consumers continued to spend at high levels during the promotional period of Black Friday through Cyber Monday this year.",
+   "category": "inflation",
+   "concepts": [
+    "inflation",
+    "monetary-policy"
+   ],
+   "lang": "en"
+  },
+  {
+   "id": "1b8vz5q",
+   "title": "Gen Z is more likely to bet on sports than invest, poll finds",
+   "link": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+   "source": "CNBC Finance",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-01T17:09:44.000Z",
+   "excerpt": "A Harris Poll commissioned by Dub found that 44% of Gen Z respondents had placed a sports bet in the past year, while just 29% invested.",
+   "category": "equity-markets",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "dfuqu0",
+   "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
+   "link": "https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html",
+   "source": "CNBC Business",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-01T16:30:18.000Z",
+   "excerpt": "It comes two weeks after Trump withdrew the nomination of Heidi Overton for FDA commissioner due to insufficient support among Senate Republicans.",
+   "category": "ma",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "tixgr9",
+   "title": "China restricts exports of humanoid robots — and underlying tech",
+   "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+   "source": "CNBC Finance",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-01T15:37:08.000Z",
+   "excerpt": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+   "category": "equity-markets",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "12cz38v",
+   "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+   "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+   "source": "CNBC Business",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-01T15:07:46.000Z",
+   "excerpt": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two electric vehicles for Ford.",
+   "category": "regulation",
+   "concepts": [
+    "disclosure"
+   ],
+   "lang": "en"
+  },
+  {
+   "id": "1ij6nxl",
+   "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
+   "link": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
+   "source": "Bank of England",
+   "sourceHome": "https://www.bankofengland.co.uk",
+   "published": "2026-12-01T13:17:16.000Z",
+   "excerpt": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
+   "category": "earnings",
+   "concepts": [
+    "financial-statements",
+    "multiples"
+   ],
+   "lang": "en"
+  },
+  {
+   "id": "1fa8keu",
+   "title": "Piero Cipollone: Interview with The Banker",
+   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+   "source": "European Central Bank",
+   "sourceHome": "https://www.ecb.europa.eu",
+   "published": "2026-12-01T08:00:00.000Z",
+   "excerpt": "",
+   "category": "central-banks",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "1f3wu51",
+   "title": "Netflix taps seasoned WBD execs for new film label",
+   "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+   "source": "CNBC Business",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-11-30T20:58:36.000Z",
+   "excerpt": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
+   "category": "ma",
+   "concepts": [
+    "ev-equity",
+    "multiples",
+    "synergies",
+    "ma-financing"
+   ],
+   "lang": "en"
+  },
   {
    "id": "ur36oy",
    "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
@@ -253,7 +400,7 @@
    "link": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09",
    "source": "Bank of England",
    "sourceHome": "https://www.bankofengland.co.uk",
-   "published": "2026-11-26T12:33:57.000Z",
+   "published": "2026-11-26T12:49:47.000Z",
    "excerpt": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
    "category": "earnings",
    "concepts": [
@@ -323,20 +470,6 @@
    "lang": "en"
   },
   {
-   "id": "1au5azj",
-   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-   "source": "Federal Reserve",
-   "sourceHome": "https://www.federalreserve.gov",
-   "published": "2026-11-25T20:00:00.000Z",
-   "excerpt": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "category": "central-banks",
-   "concepts": [
-    "fx"
-   ],
-   "lang": "en"
-  },
-  {
    "id": "2a6dum",
    "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
@@ -344,6 +477,20 @@
    "sourceHome": "https://www.federalreserve.gov",
    "published": "2026-11-25T20:00:00.000Z",
    "excerpt": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "category": "central-banks",
+   "concepts": [
+    "fx"
+   ],
+   "lang": "en"
+  },
+  {
+   "id": "1au5azj",
+   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+   "source": "Federal Reserve",
+   "sourceHome": "https://www.federalreserve.gov",
+   "published": "2026-11-25T20:00:00.000Z",
+   "excerpt": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
    "category": "central-banks",
    "concepts": [
     "fx"
@@ -436,162 +583,6 @@
    "published": "2026-11-25T10:00:00.000Z",
    "excerpt": "The Prudential Regulation Authority and Financial Conduct Authority have today published revised rules designed to support securitisation’s contribution to economic growth.",
    "category": "central-banks",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "1w8eqrx",
-   "title": "Kalshi daily volume of ‘perps’ trading begins to top its prediction markets",
-   "link": "https://www.cnbc.com/2026/11/24/kalshi-perps-volume-prediction-markets.html",
-   "source": "CNBC Finance",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-11-24T23:03:24.000Z",
-   "excerpt": "The product, the first one beyond event contracts, was introduced in May.",
-   "category": "equity-markets",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "1q78jse",
-   "title": "Utah drops criminal charges against Kalshi founders after company suspended operations in state",
-   "link": "https://www.cnbc.com/2026/11/24/utah-drops-charges-against-kalshi-after-it-halted-operations-in-state.html",
-   "source": "CNBC Finance",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-11-24T20:45:57.000Z",
-   "excerpt": "Co-founders of the prediction market platform were slated to appear in a state district court in December.",
-   "category": "regulation",
-   "concepts": [
-    "disclosure"
-   ],
-   "lang": "en"
-  },
-  {
-   "id": "4g0h8v",
-   "title": "Retail turnarounds are taking hold just in time for the holiday season",
-   "link": "https://www.cnbc.com/2026/11/24/retail-turnarounds-holiday-season.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-11-24T19:26:39.000Z",
-   "excerpt": "Retail earnings reports on Tuesday pointed to a mix of factors behind the strong results, including a resilient consumer and stronger execution.",
-   "category": "earnings",
-   "concepts": [
-    "financial-statements",
-    "multiples"
-   ],
-   "lang": "en"
-  },
-  {
-   "id": "uvoumr",
-   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-   "source": "Federal Reserve",
-   "sourceHome": "https://www.federalreserve.gov",
-   "published": "2026-11-24T19:00:00.000Z",
-   "excerpt": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-   "category": "central-banks",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "kzt7wy",
-   "title": "Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee",
-   "link": "https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc",
-   "source": "Bank of England",
-   "sourceHome": "https://www.bankofengland.co.uk",
-   "published": "2026-11-24T16:00:00.000Z",
-   "excerpt": "Daniel E. Pinto has been appointed as an external member of the Financial Policy Committee.",
-   "category": "central-banks",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "1e9xgm7",
-   "title": "Best Buy reports comparable sales growth of 6.1%, highest in five years",
-   "link": "https://www.cnbc.com/2026/11/24/best-buy-bby-q3-2027-earnings.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-11-24T14:51:58.000Z",
-   "excerpt": "Best Buy beat quarterly expectations for its fiscal third-quarter earnings results on Tuesday and raised its full-year guidance.",
-   "category": "earnings",
-   "concepts": [
-    "financial-statements",
-    "multiples"
-   ],
-   "lang": "en"
-  },
-  {
-   "id": "gjyjr",
-   "title": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
-   "link": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
-   "source": "CNBC Finance",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-11-24T13:33:26.000Z",
-   "excerpt": "The influential central banker expressed confidence that inflation will get closer to the Fed's 2% target in 2027.",
-   "category": "central-banks",
-   "concepts": [
-    "monetary-policy",
-    "wacc",
-    "inflation"
-   ],
-   "lang": "en"
-  },
-  {
-   "id": "1ie090b",
-   "title": "Some U.S. food banks see demand top pandemic levels",
-   "link": "https://www.cnbc.com/2026/11/24/us-food-banks-demand-snap.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-11-24T12:00:01.000Z",
-   "excerpt": "A combination of high costs and restrictions to federal aid have led to soaring demand at many food banks in the U.S.",
-   "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "1qzknds",
-   "title": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
-   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
-   "source": "European Central Bank",
-   "sourceHome": "https://www.ecb.europa.eu",
-   "published": "2026-11-24T11:00:00.000Z",
-   "excerpt": "",
-   "category": "central-banks",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "h29rxb",
-   "title": "Employees at Eric Trump-backed robot startup lose health benefits as company's cash crunch deepens",
-   "link": "https://www.cnbc.com/2026/11/22/foundation-future-industries-health-benefits-payroll-base-group.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-11-23T23:28:19.000Z",
-   "excerpt": "Foundation is pursuing an emergency bridge loan and has been in talks with VC firms as it waits for a $150 million investment from South Korea's Base Group.",
-   "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "1quq0y0",
-   "title": "ESPN, NFL to show Super Bowl 61 in Imax theaters",
-   "link": "https://www.cnbc.com/2026/11/23/espn-nfl-super-bowl-imax.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-11-23T21:55:27.000Z",
-   "excerpt": "In addition to ESPN channels, Super Bowl 61 will also be available on streaming platform Disney+ as well as the company's broadcast network ABC.",
-   "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "l12kf5",
-   "title": "‘This establishes a bottom’: Jensen Huang’s return seen as likely to stop market sell-off, for now",
-   "link": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo-market-rally.html",
-   "source": "CNBC Finance",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-11-23T18:00:47.000Z",
-   "excerpt": "Wall Street strategists say Jensen Huang’s return to Nvidia could steady the AI trade, though spending and data-center risks remain.",
-   "category": "equity-markets",
    "concepts": [],
    "lang": "en"
   }
