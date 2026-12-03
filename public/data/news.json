@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T23:54:46.590Z",
+ "generatedAt": "2026-12-03T05:04:30.381Z",
  "sources": [
   {
    "name": "Federal Reserve",
@@ -46,12 +46,166 @@
  ],
  "items": [
   {
+   "id": "2tvatk",
+   "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+   "link": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+   "source": "CNBC Business",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-03T00:39:07.000Z",
+   "excerpt": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.",
+   "category": "ma",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "6poa5u",
+   "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
+   "link": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
+   "source": "CNBC Business",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-02T19:07:17.000Z",
+   "excerpt": "Allegiant Air is adding Amazon Leo in-flight Wi-Fi, the last of the major U.S. carriers to pick an internet provider.",
+   "category": "ma",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "1u09rq",
+   "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+   "source": "U.S. SEC",
+   "sourceHome": "https://www.sec.gov",
+   "published": "2026-12-02T18:15:00.000Z",
+   "excerpt": "The Securities and Exchange Commission today published supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Investment Advisers Act of 1940. The Commission’s guidance reminds investment advisers that they…",
+   "category": "earnings",
+   "concepts": [
+    "financial-statements",
+    "multiples"
+   ],
+   "lang": "en"
+  },
+  {
+   "id": "36aq0f",
+   "title": "Macy's stock drops 15% as guidance underwhelms Wall Street",
+   "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
+   "source": "CNBC Business",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-02T17:39:37.000Z",
+   "excerpt": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
+   "category": "earnings",
+   "concepts": [
+    "financial-statements",
+    "multiples"
+   ],
+   "lang": "en"
+  },
+  {
+   "id": "adft08",
+   "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+   "source": "European Central Bank",
+   "sourceHome": "https://www.ecb.europa.eu",
+   "published": "2026-12-02T17:30:00.000Z",
+   "excerpt": "",
+   "category": "central-banks",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "1d8vytc",
+   "title": "Philip R. Lane: Interview with Die Zeit",
+   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+   "source": "European Central Bank",
+   "sourceHome": "https://www.ecb.europa.eu",
+   "published": "2026-12-02T16:00:00.000Z",
+   "excerpt": "",
+   "category": "central-banks",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "prm2sm",
+   "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+   "source": "European Central Bank",
+   "sourceHome": "https://www.ecb.europa.eu",
+   "published": "2026-12-02T15:00:00.000Z",
+   "excerpt": "",
+   "category": "central-banks",
+   "concepts": [
+    "fx"
+   ],
+   "lang": "en"
+  },
+  {
+   "id": "rs34i6",
+   "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
+   "link": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
+   "source": "CNBC Finance",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-02T13:22:27.000Z",
+   "excerpt": "Xpeng Co-President Brian Gu shared his humanoid robot predictions with CNBC in an interview Thursday.",
+   "category": "equity-markets",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "1w6hgyx",
+   "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
+   "link": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+   "source": "CNBC Finance",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-02T13:21:54.000Z",
+   "excerpt": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
+   "category": "equity-markets",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "tixgr9",
+   "title": "China restricts exports of humanoid robots — and underlying tech",
+   "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+   "source": "CNBC Finance",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-02T13:11:42.000Z",
+   "excerpt": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+   "category": "equity-markets",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "6g6pn3",
+   "title": "ECB publishes new digital euro progress report",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+   "source": "European Central Bank",
+   "sourceHome": "https://www.ecb.europa.eu",
+   "published": "2026-12-02T09:00:00.000Z",
+   "excerpt": "",
+   "category": "central-banks",
+   "concepts": [
+    "fx"
+   ],
+   "lang": "en"
+  },
+  {
+   "id": "8bil7",
+   "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+   "source": "European Central Bank",
+   "sourceHome": "https://www.ecb.europa.eu",
+   "published": "2026-12-02T08:40:00.000Z",
+   "excerpt": "",
+   "category": "central-banks",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
    "id": "1aq8jyh",
    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
    "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
    "source": "CNBC Finance",
    "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-01T23:33:59.000Z",
+   "published": "2026-12-02T01:10:27.000Z",
    "excerpt": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
    "category": "equity-markets",
    "concepts": [],
@@ -119,18 +273,6 @@
    "published": "2026-12-01T16:30:18.000Z",
    "excerpt": "It comes two weeks after Trump withdrew the nomination of Heidi Overton for FDA commissioner due to insufficient support among Senate Republicans.",
    "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "tixgr9",
-   "title": "China restricts exports of humanoid robots — and underlying tech",
-   "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-   "source": "CNBC Finance",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-01T15:37:08.000Z",
-   "excerpt": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
-   "category": "equity-markets",
    "concepts": [],
    "lang": "en"
   },
@@ -434,18 +576,6 @@
    "lang": "en"
   },
   {
-   "id": "rs34i6",
-   "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
-   "link": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
-   "source": "CNBC Finance",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-11-26T07:30:11.000Z",
-   "excerpt": "Xpeng Co-President Brian Gu shared his humanoid robot predictions with CNBC in an interview Thursday.",
-   "category": "equity-markets",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
    "id": "10lqyng",
    "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
    "link": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
@@ -454,135 +584,6 @@
    "published": "2026-11-26T05:36:01.000Z",
    "excerpt": "The AI boom could trigger a recession, but data centers remain an attractive investment opportunity, a hedge fund manager said.",
    "category": "macro",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "c3d1jp",
-   "title": "Macy's postpones Thanksgiving Day Parade due to severe weather",
-   "link": "https://www.cnbc.com/2026/11/25/macys-thanksgiving-day-parade-postponed.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-11-25T22:26:56.000Z",
-   "excerpt": "Macy's announced Wednesday that its annual Thanksgiving Day Parade is being postponed to Saturday due to severe weather.",
-   "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "2a6dum",
-   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-   "source": "Federal Reserve",
-   "sourceHome": "https://www.federalreserve.gov",
-   "published": "2026-11-25T20:00:00.000Z",
-   "excerpt": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "category": "central-banks",
-   "concepts": [
-    "fx"
-   ],
-   "lang": "en"
-  },
-  {
-   "id": "1au5azj",
-   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-   "source": "Federal Reserve",
-   "sourceHome": "https://www.federalreserve.gov",
-   "published": "2026-11-25T20:00:00.000Z",
-   "excerpt": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "category": "central-banks",
-   "concepts": [
-    "fx"
-   ],
-   "lang": "en"
-  },
-  {
-   "id": "1r0xck",
-   "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-   "source": "European Central Bank",
-   "sourceHome": "https://www.ecb.europa.eu",
-   "published": "2026-11-25T17:30:00.000Z",
-   "excerpt": "",
-   "category": "central-banks",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "1wvv1oq",
-   "title": "Prediction markets push OpenAI IPO expectations later into 2027",
-   "link": "https://www.cnbc.com/2026/11/25/openai-ipo-odds-2027-prediction-markets.html",
-   "source": "CNBC Finance",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-11-25T17:08:03.000Z",
-   "excerpt": "Kalshi traders have cut the odds of OpenAI confirming an IPO before June 2027, as AI stocks and related markets have weakened.",
-   "category": "capital-markets",
-   "concepts": [
-    "ipo",
-    "multiples"
-   ],
-   "lang": "en"
-  },
-  {
-   "id": "1w6hgyx",
-   "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-   "link": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-   "source": "CNBC Finance",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-11-25T14:29:00.000Z",
-   "excerpt": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
-   "category": "equity-markets",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "1k9je03",
-   "title": "Secondhand shopping is going mainstream this holiday season as consumers seek value",
-   "link": "https://www.cnbc.com/2026/11/25/secondhand-holiday-shopping-grows-as-shoppers-seek-value.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-11-25T14:17:01.000Z",
-   "excerpt": "More consumers are shopping secondhand this holiday season as they emphasize value and uniqueness in their purchases.",
-   "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "gc37hj",
-   "title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
-   "link": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
-   "source": "U.S. SEC",
-   "sourceHome": "https://www.sec.gov",
-   "published": "2026-11-25T14:10:24.000Z",
-   "excerpt": "The Securities and Exchange Commission’s Investor Advisory Committee will hold a virtual public meeting on Dec. 3, at 9:30 a.m. ET to discuss the trading of tokenized securities, bankruptcy, and accounting oversight. The meeting will be webcast…",
-   "category": "regulation",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "ah6upa",
-   "title": "Card payments edge past cash in shops; euro area consumers want both",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
-   "source": "European Central Bank",
-   "sourceHome": "https://www.ecb.europa.eu",
-   "published": "2026-11-25T10:00:00.000Z",
-   "excerpt": "",
-   "category": "central-banks",
-   "concepts": [
-    "fx"
-   ],
-   "lang": "en"
-  },
-  {
-   "id": "98ap6e",
-   "title": "Regulators implement growth-friendly securitisation reforms",
-   "link": "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms",
-   "source": "Bank of England",
-   "sourceHome": "https://www.bankofengland.co.uk",
-   "published": "2026-11-25T10:00:00.000Z",
-   "excerpt": "The Prudential Regulation Authority and Financial Conduct Authority have today published revised rules designed to support securitisation’s contribution to economic growth.",
-   "category": "central-banks",
    "concepts": [],
    "lang": "en"
   }
