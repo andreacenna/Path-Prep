@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T05:04:30.381Z",
+ "generatedAt": "2026-12-04T05:58:35.651Z",
  "sources": [
   {
    "name": "Federal Reserve",
@@ -46,14 +46,122 @@
  ],
  "items": [
   {
+   "id": "55styr",
+   "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+   "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
+   "source": "CNBC Finance",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-04T05:17:33.000Z",
+   "excerpt": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
+   "category": "equity-markets",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "1nx9h3l",
+   "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+   "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+   "source": "CNBC Finance",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-04T02:13:48.000Z",
+   "excerpt": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+   "category": "equity-markets",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "1y92fch",
+   "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
+   "link": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
+   "source": "CNBC Business",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-03T23:08:47.000Z",
+   "excerpt": "YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the awards show media rights.",
+   "category": "ma",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "1aanx9f",
+   "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+   "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+   "source": "CNBC Finance",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-03T20:04:53.000Z",
+   "excerpt": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
+   "category": "equity-markets",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "1jjvltj",
+   "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+   "link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+   "source": "CNBC Finance",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-03T19:08:31.000Z",
+   "excerpt": "It’s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it supports the industry’s growth.",
+   "category": "equity-markets",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "1aaatkw",
+   "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
+   "link": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
+   "source": "CNBC Business",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-03T17:12:30.000Z",
+   "excerpt": "The RAV4 is a crucial product for the Japanese automaker and has been among the bestselling vehicles in the U.S. for a decade but sales have fallen in 2026.",
+   "category": "ma",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
    "id": "2tvatk",
    "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
    "link": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
    "source": "CNBC Business",
    "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-03T00:39:07.000Z",
+   "published": "2026-12-03T16:24:42.000Z",
    "excerpt": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.",
    "category": "ma",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "5qmkz0",
+   "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+   "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+   "source": "CNBC Finance",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-03T16:13:18.000Z",
+   "excerpt": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
+   "category": "equity-markets",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "tva5ld",
+   "title": "Victoria’s Secret to wind down operations of Adore Me brand",
+   "link": "https://www.cnbc.com/2026/12/03/victorias-secret-adore-me-wind-down.html",
+   "source": "CNBC Business",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-03T16:03:07.000Z",
+   "excerpt": "Victoria's Secret has announced it will wind down its Adore Me brand to focus on its Victoria's Secret and Pink brands.",
+   "category": "ma",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "2spufp",
+   "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+   "link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
+   "source": "CNBC Finance",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-03T12:00:01.000Z",
+   "excerpt": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
+   "category": "equity-markets",
    "concepts": [],
    "lang": "en"
   },
@@ -483,107 +591,6 @@
    "published": "2026-11-27T09:00:00.000Z",
    "excerpt": "",
    "category": "central-banks",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "iutzaj",
-   "title": "Microdrama apps chase profits as Hollywood moves into short-form, vertical video",
-   "link": "https://www.cnbc.com/2026/11/26/micro-drama-apps-hollywood-vertical-video.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-11-26T18:27:43.000Z",
-   "excerpt": "The microdrama category has exploded at a time when traditional forms of media face waning interest and YouTube claims more viewing hours.",
-   "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "1iw5ize",
-   "title": "Semiconductor chips are the new oil. Here's why",
-   "link": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
-   "source": "CNBC Finance",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-11-26T17:52:15.000Z",
-   "excerpt": "Semiconductor exports overtook oil and gas for the first time in 2026, as the AI boom fueled chip demand.",
-   "category": "equity-markets",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "11vsvy7",
-   "title": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
-   "link": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
-   "source": "CNBC Finance",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-11-26T16:00:01.000Z",
-   "excerpt": "ETF Action founding partner Mike Akins and GraniteShares CEO Will Rhind react to Nvidia's sharp losses and latest comeback.",
-   "category": "equity-markets",
-   "concepts": [
-    "multiples"
-   ],
-   "lang": "en"
-  },
-  {
-   "id": "p08syx",
-   "title": "Payments systems Memorandum of Understanding",
-   "link": "https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding",
-   "source": "Bank of England",
-   "sourceHome": "https://www.bankofengland.co.uk",
-   "published": "2026-11-26T15:00:00.000Z",
-   "excerpt": "Bank of England, PRA, FCA and PSR review Memorandum of Understanding in relation to payment systems in the UK",
-   "category": "central-banks",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "1jd2bij",
-   "title": "Statistical Notice 2026/09 - Update to the classification of accounts guide",
-   "link": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09",
-   "source": "Bank of England",
-   "sourceHome": "https://www.bankofengland.co.uk",
-   "published": "2026-11-26T12:49:47.000Z",
-   "excerpt": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
-   "category": "earnings",
-   "concepts": [
-    "financial-statements",
-    "multiples"
-   ],
-   "lang": "en"
-  },
-  {
-   "id": "2uuio6",
-   "title": "Meeting of 28-29 October 2026",
-   "link": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-   "source": "European Central Bank",
-   "sourceHome": "https://www.ecb.europa.eu",
-   "published": "2026-11-26T12:30:00.000Z",
-   "excerpt": "",
-   "category": "central-banks",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "1rdaymj",
-   "title": "Financial Policy Committee Record – November 2026",
-   "link": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-   "source": "Bank of England",
-   "sourceHome": "https://www.bankofengland.co.uk",
-   "published": "2026-11-26T10:30:00.000Z",
-   "excerpt": "Our Financial Policy Committee (FPC) meets to identify risks to financial stability and agree policy actions aimed at safeguarding the resilience of the UK financial system.",
-   "category": "central-banks",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "10lqyng",
-   "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
-   "link": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
-   "source": "CNBC Finance",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-11-26T05:36:01.000Z",
-   "excerpt": "The AI boom could trigger a recession, but data centers remain an attractive investment opportunity, a hedge fund manager said.",
-   "category": "macro",
    "concepts": [],
    "lang": "en"
   }
