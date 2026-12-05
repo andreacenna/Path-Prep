@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T23:16:39.630Z",
+ "generatedAt": "2026-12-05T14:24:24.564Z",
  "sources": [
   {
    "name": "Federal Reserve",
@@ -45,6 +45,18 @@
   }
  ],
  "items": [
+  {
+   "id": "d2lxey",
+   "title": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
+   "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+   "source": "CNBC Finance",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-05T13:54:33.000Z",
+   "excerpt": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+   "category": "equity-markets",
+   "concepts": [],
+   "lang": "en"
+  },
   {
    "id": "1jwpt2n",
    "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
@@ -615,18 +627,6 @@
    "published": "2026-11-29T13:00:01.000Z",
    "excerpt": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
    "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "z572kn",
-   "title": "Boris Vujčić: Interview with Kurier",
-   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-   "source": "European Central Bank",
-   "sourceHome": "https://www.ecb.europa.eu",
-   "published": "2026-11-28T08:00:00.000Z",
-   "excerpt": "",
-   "category": "central-banks",
    "concepts": [],
    "lang": "en"
   }
