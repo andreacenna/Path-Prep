@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T01:14:10.562Z",
+ "generatedAt": "2026-12-16T15:59:33.040Z",
  "sources": [
   {
    "name": "Federal Reserve",
@@ -46,18 +46,70 @@
  ],
  "items": [
   {
+   "id": "ad46r8",
+   "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+   "source": "U.S. SEC",
+   "sourceHome": "https://www.sec.gov",
+   "published": "2026-12-16T14:30:24.000Z",
+   "excerpt": "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…",
+   "category": "ma",
+   "concepts": [
+    "ev-equity",
+    "multiples",
+    "synergies",
+    "ma-financing"
+   ],
+   "lang": "en"
+  },
+  {
+   "id": "1sjclxc",
+   "title": "Index-linked Treasury Stock",
+   "link": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
+   "source": "Bank of England",
+   "sourceHome": "https://www.bankofengland.co.uk",
+   "published": "2026-12-16T14:30:00.000Z",
+   "excerpt": "Index-linked treasury stocks are gilts issued by the UK Government. They pay out twice a year, with the amount indexed to the Retail Prices Index.",
+   "category": "equity-markets",
+   "concepts": [
+    "multiples"
+   ],
+   "lang": "en"
+  },
+  {
+   "id": "1m0hiek",
+   "title": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
+   "link": "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html",
+   "source": "CNBC Business",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-16T14:00:01.000Z",
+   "excerpt": "American Airlines customers will have to spend more to earn some frequent flyer status levels in the upcoming earning year.",
+   "category": "ma",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
    "id": "127nlo7",
-   "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
+   "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
    "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
    "source": "CNBC Business",
    "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-15T23:16:17.000Z",
-   "excerpt": "UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
-   "category": "earnings",
-   "concepts": [
-    "financial-statements",
-    "multiples"
-   ],
+   "published": "2026-12-16T13:52:39.000Z",
+   "excerpt": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+   "category": "ma",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "155o7c3",
+   "title": "Announcement of the publication of the Governor's interview transcript",
+   "link": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
+   "source": "Bank of England",
+   "sourceHome": "https://www.bankofengland.co.uk",
+   "published": "2026-12-16T10:00:00.000Z",
+   "excerpt": "Statement from the Bank of England",
+   "category": "central-banks",
+   "concepts": [],
    "lang": "en"
   },
   {
@@ -717,68 +769,6 @@
    "published": "2026-12-09T17:22:45.000Z",
    "excerpt": "Southwest is planning a 70,000-square-foot airport lounge in Denver, which would be the biggest in the Americas.",
    "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "qxtgif",
-   "title": "First meeting of the Systemic Resilience Council",
-   "link": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
-   "source": "Bank of England",
-   "sourceHome": "https://www.bankofengland.co.uk",
-   "published": "2026-12-09T15:00:00.000Z",
-   "excerpt": "The Systemic Resilience Council brings together authorities and industry leaders to strengthen the cyber and operational resilience of the UK financial system.",
-   "category": "central-banks",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "13wer4d",
-   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-   "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-   "source": "CNBC Finance",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-09T14:35:28.000Z",
-   "excerpt": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
-   "category": "equity-markets",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "fghwbb",
-   "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
-   "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-09T14:24:02.000Z",
-   "excerpt": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
-   "category": "equity-markets",
-   "concepts": [
-    "multiples"
-   ],
-   "lang": "en"
-  },
-  {
-   "id": "oworu8",
-   "title": "Lululemon says it will exit footwear category, reports declining sales",
-   "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-09T12:51:21.000Z",
-   "excerpt": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
-   "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "df7jr",
-   "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-   "source": "CNBC Finance",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-09T02:19:47.000Z",
-   "excerpt": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
-   "category": "equity-markets",
    "concepts": [],
    "lang": "en"
   }
