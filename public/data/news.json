@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T10:51:46.081Z",
+ "generatedAt": "2026-12-20T20:06:45.133Z",
  "sources": [
   {
    "name": "Federal Reserve",
@@ -45,6 +45,32 @@
   }
  ],
  "items": [
+  {
+   "id": "ohnbud",
+   "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+   "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+   "source": "CNBC Business",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-20T13:08:38.000Z",
+   "excerpt": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+   "category": "ma",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "18iqaew",
+   "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+   "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+   "source": "CNBC Business",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-20T13:07:37.000Z",
+   "excerpt": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
+   "category": "ma",
+   "concepts": [
+    "fx"
+   ],
+   "lang": "en"
+  },
   {
    "id": "1cbf2w6",
    "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
@@ -143,18 +169,6 @@
    "lang": "en"
   },
   {
-   "id": "ohnbud",
-   "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-   "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-18T15:21:21.000Z",
-   "excerpt": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-   "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
    "id": "x26cab",
    "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
    "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
@@ -180,20 +194,6 @@
    "category": "capital-markets",
    "concepts": [
     "ipo"
-   ],
-   "lang": "en"
-  },
-  {
-   "id": "18iqaew",
-   "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-   "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-18T13:22:57.000Z",
-   "excerpt": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
-   "category": "ma",
-   "concepts": [
-    "fx"
    ],
    "lang": "en"
   },
