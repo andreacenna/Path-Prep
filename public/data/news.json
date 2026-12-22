@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T23:02:23.965Z",
+ "generatedAt": "2026-12-22T12:43:17.408Z",
  "sources": [
   {
    "name": "Federal Reserve",
@@ -45,6 +45,42 @@
   }
  ],
  "items": [
+  {
+   "id": "erggmc",
+   "title": "Bank of England statement: Persia International Bank Plc",
+   "link": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
+   "source": "Bank of England",
+   "sourceHome": "https://www.bankofengland.co.uk",
+   "published": "2026-12-22T09:10:00.000Z",
+   "excerpt": "Statement from the Bank of England",
+   "category": "central-banks",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "sxu6ug",
+   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+   "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+   "source": "CNBC Finance",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-22T05:53:00.000Z",
+   "excerpt": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+   "category": "equity-markets",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "gntif6",
+   "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+   "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+   "source": "CNBC Finance",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-22T01:08:17.000Z",
+   "excerpt": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+   "category": "equity-markets",
+   "concepts": [],
+   "lang": "en"
+  },
   {
    "id": "3el2oo",
    "title": "Christmas tree indicator points to cautious consumer spending",
@@ -612,18 +648,6 @@
    "lang": "en"
   },
   {
-   "id": "gntif6",
-   "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-   "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "source": "CNBC Finance",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-17T05:07:40.000Z",
-   "excerpt": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
-   "category": "equity-markets",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
    "id": "bqquzl",
    "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
    "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
@@ -814,33 +838,6 @@
    "category": "ma",
    "concepts": [
     "fx"
-   ],
-   "lang": "en"
-  },
-  {
-   "id": "11jyuzc",
-   "title": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
-   "link": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-15T16:13:49.000Z",
-   "excerpt": "Airbus is expanding its factory footprint in North Carolina and will increase production of fuselages for its A350 wide-body airplanes.",
-   "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "pg2k8n",
-   "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-   "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-15T15:45:20.000Z",
-   "excerpt": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
-   "category": "earnings",
-   "concepts": [
-    "financial-statements",
-    "multiples"
    ],
    "lang": "en"
   }
