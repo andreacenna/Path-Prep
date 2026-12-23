@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T12:20:46.539Z",
+ "generatedAt": "2026-12-23T21:20:45.219Z",
  "sources": [
   {
    "name": "Federal Reserve",
@@ -46,12 +46,36 @@
  ],
  "items": [
   {
+   "id": "1k1i2yb",
+   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+   "source": "CNBC Finance",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-23T15:55:45.000Z",
+   "excerpt": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+   "category": "equity-markets",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "6c4waz",
+   "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+   "link": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
+   "source": "Bank of England",
+   "sourceHome": "https://www.bankofengland.co.uk",
+   "published": "2026-12-23T14:00:00.000Z",
+   "excerpt": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up…",
+   "category": "central-banks",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
    "id": "1wg0nyj",
    "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
    "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
    "source": "CNBC Business",
    "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-23T12:00:01.000Z",
+   "published": "2026-12-23T13:51:38.000Z",
    "excerpt": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
    "category": "ma",
    "concepts": [],
@@ -588,18 +612,6 @@
    "lang": "en"
   },
   {
-   "id": "1k1i2yb",
-   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-   "source": "CNBC Finance",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-17T13:51:23.000Z",
-   "excerpt": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
-   "category": "equity-markets",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
    "id": "zu15gb",
    "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
    "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
@@ -704,97 +716,6 @@
    "published": "2026-12-16T22:11:21.000Z",
    "excerpt": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
    "category": "equity-markets",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "slxhq8",
-   "title": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
-   "link": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-16T19:02:28.000Z",
-   "excerpt": "The 18,000-seat venue will sit next to Universal's newest theme park, Epic Universe, in Orlando.",
-   "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "1cyqkk1",
-   "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
-   "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-16T18:35:10.000Z",
-   "excerpt": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
-   "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "1ikt1lw",
-   "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
-   "link": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-16T17:57:28.000Z",
-   "excerpt": "United Airlines is appointing Vasu Raja, who was ousted from American in 2024, to run its loyalty program.",
-   "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "ad46r8",
-   "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
-   "link": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
-   "source": "U.S. SEC",
-   "sourceHome": "https://www.sec.gov",
-   "published": "2026-12-16T14:30:24.000Z",
-   "excerpt": "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…",
-   "category": "ma",
-   "concepts": [
-    "ev-equity",
-    "multiples",
-    "synergies",
-    "ma-financing"
-   ],
-   "lang": "en"
-  },
-  {
-   "id": "1sjclxc",
-   "title": "Index-linked Treasury Stock",
-   "link": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
-   "source": "Bank of England",
-   "sourceHome": "https://www.bankofengland.co.uk",
-   "published": "2026-12-16T14:30:00.000Z",
-   "excerpt": "Index-linked treasury stocks are gilts issued by the UK Government. They pay out twice a year, with the amount indexed to the Retail Prices Index.",
-   "category": "equity-markets",
-   "concepts": [
-    "multiples"
-   ],
-   "lang": "en"
-  },
-  {
-   "id": "1m0hiek",
-   "title": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
-   "link": "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-16T14:00:01.000Z",
-   "excerpt": "American Airlines customers will have to spend more to earn some frequent flyer status levels in the upcoming earning year.",
-   "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "127nlo7",
-   "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
-   "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-16T13:52:39.000Z",
-   "excerpt": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
-   "category": "ma",
    "concepts": [],
    "lang": "en"
   }
