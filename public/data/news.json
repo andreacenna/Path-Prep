@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T21:29:15.795Z",
+ "generatedAt": "2026-12-23T12:20:46.539Z",
  "sources": [
   {
    "name": "Federal Reserve",
@@ -45,6 +45,18 @@
   }
  ],
  "items": [
+  {
+   "id": "1wg0nyj",
+   "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+   "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+   "source": "CNBC Business",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-23T12:00:01.000Z",
+   "excerpt": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
+   "category": "ma",
+   "concepts": [],
+   "lang": "en"
+  },
   {
    "id": "p5kpqf",
    "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
@@ -783,18 +795,6 @@
    "published": "2026-12-16T13:52:39.000Z",
    "excerpt": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
    "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "155o7c3",
-   "title": "Announcement of the publication of the Governor's interview transcript",
-   "link": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
-   "source": "Bank of England",
-   "sourceHome": "https://www.bankofengland.co.uk",
-   "published": "2026-12-16T10:00:00.000Z",
-   "excerpt": "Statement from the Bank of England",
-   "category": "central-banks",
    "concepts": [],
    "lang": "en"
   }
