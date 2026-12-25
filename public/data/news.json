@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T21:18:46.293Z",
+ "generatedAt": "2026-12-25T12:15:50.569Z",
  "sources": [
   {
    "name": "Federal Reserve",
@@ -420,45 +420,6 @@
    "category": "capital-markets",
    "concepts": [
     "ipo"
-   ],
-   "lang": "en"
-  },
-  {
-   "id": "1307nt1",
-   "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
-   "link": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
-   "source": "Bank of England",
-   "sourceHome": "https://www.bankofengland.co.uk",
-   "published": "2026-12-18T10:00:00.000Z",
-   "excerpt": "The Prudential Regulation Authority (PRA), Financial Conduct Authority (FCA) and the Society of Lloyd’s (Lloyd’s) have agreed to take forward a new approach for senior management function appointments at Lloyd’s managing agents, following the successful…",
-   "category": "central-banks",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "95v5iy",
-   "title": "ECB wage tracker at 2.7% in 2027",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-   "source": "European Central Bank",
-   "sourceHome": "https://www.ecb.europa.eu",
-   "published": "2026-12-18T09:00:00.000Z",
-   "excerpt": "",
-   "category": "central-banks",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "z8lmpe",
-   "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-   "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-17T22:15:31.000Z",
-   "excerpt": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
-   "category": "earnings",
-   "concepts": [
-    "financial-statements",
-    "multiples"
    ],
    "lang": "en"
   }
