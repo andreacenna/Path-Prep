@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T21:20:04.794Z",
+ "generatedAt": "2026-12-26T11:42:24.675Z",
  "sources": [
   {
    "name": "Federal Reserve",
@@ -295,32 +295,6 @@
    "concepts": [
     "fx"
    ],
-   "lang": "en"
-  },
-  {
-   "id": "1cbf2w6",
-   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-   "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-   "source": "CNBC Finance",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-19T04:28:46.000Z",
-   "excerpt": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-   "category": "regulation",
-   "concepts": [
-    "disclosure"
-   ],
-   "lang": "en"
-  },
-  {
-   "id": "10vnf57",
-   "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-   "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-   "source": "CNBC Finance",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-18T22:43:03.000Z",
-   "excerpt": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-   "category": "equity-markets",
-   "concepts": [],
    "lang": "en"
   }
  ]
