@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T11:49:44.276Z",
+ "generatedAt": "2026-12-27T20:41:30.604Z",
  "sources": [
   {
    "name": "Federal Reserve",
@@ -256,44 +256,6 @@
    "concepts": [
     "monetary-policy",
     "wacc"
-   ],
-   "lang": "en"
-  },
-  {
-   "id": "ehtbi2",
-   "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-   "link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-20T18:18:29.000Z",
-   "excerpt": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
-   "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "ohnbud",
-   "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-   "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-20T13:08:38.000Z",
-   "excerpt": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-   "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "18iqaew",
-   "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-   "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-20T13:07:37.000Z",
-   "excerpt": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
-   "category": "ma",
-   "concepts": [
-    "fx"
    ],
    "lang": "en"
   }
