@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T13:34:08.353Z",
+ "generatedAt": "2026-12-29T22:14:32.084Z",
  "sources": [
   {
    "name": "Federal Reserve",
@@ -45,6 +45,42 @@
   }
  ],
  "items": [
+  {
+   "id": "v5fh71",
+   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+   "source": "Federal Reserve",
+   "sourceHome": "https://www.federalreserve.gov",
+   "published": "2026-12-29T19:00:00.000Z",
+   "excerpt": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "category": "central-banks",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "1vxer0i",
+   "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+   "link": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+   "source": "CNBC Finance",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-29T14:51:07.000Z",
+   "excerpt": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
+   "category": "equity-markets",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "1qtb948",
+   "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+   "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+   "source": "CNBC Business",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-29T14:03:05.000Z",
+   "excerpt": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
+   "category": "ma",
+   "concepts": [],
+   "lang": "en"
+  },
   {
    "id": "2z9jr3",
    "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
@@ -166,30 +202,6 @@
    "published": "2026-12-23T13:51:38.000Z",
    "excerpt": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
    "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "p5kpqf",
-   "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
-   "link": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-22T21:19:22.000Z",
-   "excerpt": "Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.",
-   "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "3el2oo",
-   "title": "Christmas tree indicator points to cautious consumer spending",
-   "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "source": "CNBC Finance",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-22T15:27:35.000Z",
-   "excerpt": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
-   "category": "equity-markets",
    "concepts": [],
    "lang": "en"
   }
