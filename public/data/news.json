@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T12:52:09.271Z",
+ "generatedAt": "2026-12-30T22:07:04.770Z",
  "sources": [
   {
    "name": "Federal Reserve",
@@ -45,6 +45,57 @@
   }
  ],
  "items": [
+  {
+   "id": "1e8y5dc",
+   "title": "Prediction market traders are split on rate outlook for 2027",
+   "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+   "source": "CNBC Finance",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-30T19:47:49.000Z",
+   "excerpt": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+   "category": "central-banks",
+   "concepts": [
+    "monetary-policy",
+    "wacc"
+   ],
+   "lang": "en"
+  },
+  {
+   "id": "12pmmey",
+   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "source": "CNBC Finance",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-30T19:43:41.000Z",
+   "excerpt": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+   "category": "equity-markets",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "vq88sn",
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "source": "Federal Reserve",
+   "sourceHome": "https://www.federalreserve.gov",
+   "published": "2026-12-30T19:00:00.000Z",
+   "excerpt": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "category": "central-banks",
+   "concepts": [],
+   "lang": "en"
+  },
+  {
+   "id": "lxp9t",
+   "title": "Restaurant bankruptcies hit record high in 2026",
+   "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+   "source": "CNBC Business",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-30T17:39:28.000Z",
+   "excerpt": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+   "category": "ma",
+   "concepts": [],
+   "lang": "en"
+  },
   {
    "id": "v5fh71",
    "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
@@ -166,42 +217,6 @@
    "published": "2026-12-24T07:00:00.000Z",
    "excerpt": "",
    "category": "central-banks",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "1k1i2yb",
-   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-   "source": "CNBC Finance",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-23T15:55:45.000Z",
-   "excerpt": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
-   "category": "equity-markets",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "6c4waz",
-   "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
-   "link": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
-   "source": "Bank of England",
-   "sourceHome": "https://www.bankofengland.co.uk",
-   "published": "2026-12-23T14:00:00.000Z",
-   "excerpt": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up…",
-   "category": "central-banks",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "1wg0nyj",
-   "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
-   "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
-   "source": "CNBC Business",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-23T13:51:38.000Z",
-   "excerpt": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
-   "category": "ma",
    "concepts": [],
    "lang": "en"
   }
