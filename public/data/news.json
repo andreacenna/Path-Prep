@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T13:09:03.102Z",
+ "generatedAt": "2026-12-31T21:52:58.917Z",
  "sources": [
   {
    "name": "Federal Reserve",
@@ -45,6 +45,18 @@
   }
  ],
  "items": [
+  {
+   "id": "ns7d3i",
+   "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+   "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+   "source": "CNBC Business",
+   "sourceHome": "https://www.cnbc.com",
+   "published": "2026-12-31T21:18:13.000Z",
+   "excerpt": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+   "category": "ma",
+   "concepts": [],
+   "lang": "en"
+  },
   {
    "id": "6q1gmz",
    "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
@@ -205,18 +217,6 @@
    "published": "2026-12-28T13:00:41.000Z",
    "excerpt": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
    "category": "ma",
-   "concepts": [],
-   "lang": "en"
-  },
-  {
-   "id": "zb2i2e",
-   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-   "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-   "source": "CNBC Finance",
-   "sourceHome": "https://www.cnbc.com",
-   "published": "2026-12-24T16:34:28.000Z",
-   "excerpt": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
-   "category": "equity-markets",
    "concepts": [],
    "lang": "en"
   }
